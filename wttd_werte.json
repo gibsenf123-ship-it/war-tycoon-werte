@@ -1,0 +1,366 @@
+{
+ "Su-47 Berkut": {
+  "wert": 7500.0,
+  "zeit": 1798227194.4123206
+ },
+ "Mi24 Superhind": {
+  "wert": 8000.0,
+  "zeit": 1798227194.4123201
+ },
+ "Independence X": {
+  "wert": 17300.0,
+  "zeit": 1798227194.412317
+ },
+ "F-117N Seahawk": {
+  "wert": 16000.0,
+  "zeit": 1798227194.4123185
+ },
+ "BMD-4M": {
+  "wert": 15500.0,
+  "zeit": 1798227194.412319
+ },
+ "AH-64 Apache Longbow": {
+  "wert": 13200.0,
+  "zeit": 1798227194.412319
+ },
+ "TOS-01 Buratino": {
+  "wert": 11100.0,
+  "zeit": 1798227194.4123194
+ },
+ "F-47 Prototype": {
+  "wert": 9900.0,
+  "zeit": 1798227194.4123194
+ },
+ "F-35I Lightning II": {
+  "wert": 9400.0,
+  "zeit": 1798227194.41232
+ },
+ "EMBT": {
+  "wert": 6600.0,
+  "zeit": 1798227194.4123209
+ },
+ "TO-55": {
+  "wert": 5300.0,
+  "zeit": 1798227194.412321
+ },
+ "SR-3 Vikhr": {
+  "wert": 5200.0,
+  "zeit": 1798227194.4123213
+ },
+ "F-35G Lightning II": {
+  "wert": 5100.0,
+  "zeit": 1798227194.4123216
+ },
+ "YF-23 Black Widow II": {
+  "wert": 4300.0,
+  "zeit": 1798227194.4123218
+ },
+ "Ekranoplan": {
+  "wert": 3900.0,
+  "zeit": 1798227194.4123218
+ },
+ "B-21 MOP": {
+  "wert": 3800.0,
+  "zeit": 1798227194.4123223
+ },
+ "B-1R Regional": {
+  "wert": 3400.0,
+  "zeit": 1798227194.412325
+ },
+ "F-35C Lightning II": {
+  "wert": 3400.0,
+  "zeit": 1798227194.4123251
+ },
+ "Merkava MK3B": {
+  "wert": 3300.0,
+  "zeit": 1798227194.4123254
+ },
+ "RAH-66 Comanche Hunter": {
+  "wert": 2600.0,
+  "zeit": 1798227194.4123254
+ },
+ "Silent Hawk": {
+  "wert": 1300.0,
+  "zeit": 1798227194.4123256
+ },
+ "A-10 Warthog: Black Snake": {
+  "wert": 573.0,
+  "zeit": 1798227194.412326
+ },
+ "Diamond Bite": {
+  "wert": 996.0,
+  "zeit": 1798227194.4123268
+ },
+ "AWP": {
+  "wert": 327.0,
+  "zeit": 1798227194.412327
+ },
+ "Hardened Veteran": {
+  "wert": 1200.0,
+  "zeit": 1798227194.4123275
+ },
+ "B-2 Spirit": {
+  "wert": 492.0,
+  "zeit": 1798227194.4123278
+ },
+ "BMPT Terminator": {
+  "wert": 494.0,
+  "zeit": 1798227194.4123278
+ },
+ "Bob Semple": {
+  "wert": 210.0,
+  "zeit": 1798227194.412328
+ },
+ "E-100": {
+  "wert": 513.0,
+  "zeit": 1798227194.4123282
+ },
+ "EA-18 Growler": {
+  "wert": 555.0,
+  "zeit": 1798227194.4123287
+ },
+ "F-14D Super Tomcat": {
+  "wert": 704.0,
+  "zeit": 1798227194.4123287
+ },
+ "Grinning Jack": {
+  "wert": 1300.0,
+  "zeit": 1798227194.412329
+ },
+ "Primer": {
+  "wert": 1900.0,
+  "zeit": 1798227194.4123292
+ },
+ "F-35A Aggressor": {
+  "wert": 1100.0,
+  "zeit": 1798227194.4123294
+ },
+ "F-35B Aggressor": {
+  "wert": 1100.0,
+  "zeit": 1798227194.4123297
+ },
+ "Grenade Launcher": {
+  "wert": 19.0,
+  "zeit": 1798227194.4123297
+ },
+ "KA-50 Black Shark": {
+  "wert": 506.0,
+  "zeit": 1798227194.41233
+ },
+ "LAV-AD": {
+  "wert": 382.0,
+  "zeit": 1798227194.4123318
+ },
+ "Leopard 2A-RC": {
+  "wert": 703.0,
+  "zeit": 1798227194.412332
+ },
+ "M1A2 SEP Tusk II": {
+  "wert": 900.0,
+  "zeit": 1798227194.4123323
+ },
+ "Snipex Alligator": {
+  "wert": 1300.0,
+  "zeit": 1798227194.4123323
+ },
+ "Stryker C-UAS": {
+  "wert": 864.0,
+  "zeit": 1798227194.4123328
+ },
+ "Su-25 Frogfoot": {
+  "wert": 410.0,
+  "zeit": 1798227194.4123328
+ },
+ "T-72 Moderna": {
+  "wert": 828.0,
+  "zeit": 1798227194.4123337
+ },
+ "T-90M Breakthrough": {
+  "wert": 858.0,
+  "zeit": 1798227194.4123337
+ },
+ "Tommy Gun": {
+  "wert": 1100.0,
+  "zeit": 1798227194.412334
+ },
+ "Silver Fang": {
+  "wert": 143.0,
+  "zeit": 1798228567.9992976
+ },
+ "AA-12": {
+  "wert": 714.0,
+  "zeit": 1798227194.4123347
+ },
+ "Apache Longbow Desert Camo": {
+  "wert": 363.0,
+  "zeit": 1798227194.4123363
+ },
+ "Apache Desert Camo": {
+  "wert": 282.0,
+  "zeit": 1798227194.4123366
+ },
+ "Violet Witch": {
+  "wert": 191.0,
+  "zeit": 1798227194.4123368
+ },
+ "Graffiti Drip": {
+  "wert": 122.0,
+  "zeit": 1798227194.4123368
+ },
+ "Eitan AFV": {
+  "wert": 594.0,
+  "zeit": 1798227194.4123373
+ },
+ "FN-F2000S": {
+  "wert": 695.0,
+  "zeit": 1798227194.4123373
+ },
+ "KS-1": {
+  "wert": 9.0,
+  "zeit": 1798227194.4123378
+ },
+ "Sherman Calliope": {
+  "wert": 728.0,
+  "zeit": 1798227194.412338
+ },
+ "AS-VAL": {
+  "wert": 1500.0,
+  "zeit": 1798227194.4123383
+ },
+ "BTR-80": {
+  "wert": 58.0,
+  "zeit": 1798227194.4123385
+ },
+ "BTR-80 Kliver": {
+  "wert": 439.0,
+  "zeit": 1798227194.4123387
+ },
+ "Boxer CRV": {
+  "wert": 619.0,
+  "zeit": 1798227194.4123387
+ },
+ "CH-47 Chinook: Crimson Sleigh": {
+  "wert": 207.0,
+  "zeit": 1798227194.412339
+ },
+ "Esskeetit": {
+  "wert": 84.0,
+  "zeit": 1798228567.9992988
+ },
+ "Lil Pump Shotgun": {
+  "wert": 112.0,
+  "zeit": 1798227194.4123394
+ },
+ "M2A2 Bradley Linebacker": {
+  "wert": 1400.0,
+  "zeit": 1798227194.4123397
+ },
+ "Saiga-12k": {
+  "wert": 22.0,
+  "zeit": 1798227194.41234
+ },
+ "UH-60 Black Hawk: MEDEVAC": {
+  "wert": 188.0,
+  "zeit": 1798227194.4123402
+ },
+ "VCAC Mephisto": {
+  "wert": 66.0,
+  "zeit": 1798227194.4123402
+ },
+ "AK12": {
+  "wert": 4.0,
+  "zeit": 1798227194.4123404
+ },
+ "M35 Gun Truck": {
+  "wert": 131.0,
+  "zeit": 1798227194.4123406
+ },
+ "MH-60L DAP: Pale Phantom": {
+  "wert": 10.0,
+  "zeit": 1798227194.4123409
+ },
+ "MP7": {
+  "wert": 2.0,
+  "zeit": 1798227194.4123414
+ },
+ "USP 45": {
+  "wert": 7.0,
+  "zeit": 1798227194.4123414
+ },
+ "Antimatter": {
+  "wert": 1100.0,
+  "zeit": 1798228567.9992933
+ },
+ "Nebula": {
+  "wert": 943.0,
+  "zeit": 1798228567.9992955
+ },
+ "Lunar Bloom": {
+  "wert": 476.0,
+  "zeit": 1798228567.9992962
+ },
+ "Cornfed": {
+  "wert": 157.0,
+  "zeit": 1798228567.9992971
+ },
+ "Forged": {
+  "wert": 100.0,
+  "zeit": 1798228567.999298
+ },
+ "Phantom Drift": {
+  "wert": 41.0,
+  "zeit": 1798228567.9992993
+ },
+ "Web": {
+  "wert": 6.0,
+  "zeit": 1798228567.9993
+ },
+ "Navy": {
+  "wert": 5.0,
+  "zeit": 1798228567.9993007
+ },
+ "Golden Laser Grid": {
+  "wert": 3.0,
+  "zeit": 1798228567.9993012
+ },
+ "Cobalt Laser Grid": {
+  "wert": 2.0,
+  "zeit": 1798228567.999302
+ },
+ "Emerald Laser Grid": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993024
+ },
+ "Crimson Laser Grid": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993029
+ },
+ "Ruby": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993064
+ },
+ "Bronze": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993072
+ },
+ "Carbon": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993079
+ },
+ "Emerald": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993083
+ },
+ "Mariner": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993088
+ },
+ "Nightwave": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993093
+ },
+ "Overgrowth": {
+  "wert": 2.0,
+  "zeit": 1798228567.9993098
+ }
+}
